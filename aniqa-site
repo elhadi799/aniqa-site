@@ -1,0 +1,30 @@
+// src/App.jsx
+import React from 'react';
+import './App.css';
+
+function App() {
+  return (
+    <div className="bg-white text-plum min-h-screen font-sans">
+      <header className="p-6 flex justify-between items-center">
+        <img src="/logo.png" alt="Dr. Aniqa Jahaan Logo" className="h-12" />
+        <nav className="space-x-4">
+          <a href="#about">About</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#ptos">PTOS</a>
+        </nav>
+      </header>
+
+      <main className="p-6">
+        <section className="text-center mt-12">
+          <h1 className="text-4xl font-serif">Dr. Aniqa Jahaan</h1>
+          <p className="mt-4 text-lg">Empowering beauty, science, and purpose.</p>
+          <img src="/hero-placeholder.jpg" alt="Hero" className="mt-6 mx-auto rounded-lg shadow-lg w-full max-w-2xl" />
+        </section>
+      </main>
+
+      <footer className="p-6 text-center text-sm text-gray-500">
+        &copy; 2025 Dr. Aniqa Jahaan. All rights reserved.
+      </footer>
+    </div>
+  );
+}
